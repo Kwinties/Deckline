@@ -26,6 +26,8 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 - Includes subdecks automatically in targets, progress and today's counts.
 - Supports start dates, custom display names, expected total cards, and manual daily target overrides.
 - Shows a **live daily pace** while you pick your dates: new cards a day until the cut-off, then reviews a day until the deadline, updating as you type. The same card runs backwards too, turning a pace you choose into the dates that deliver it.
+- **Your plan** (new in v3.2): four presets on the *Planning* page (Exam in months, Weekly quiz, Just the new cards, Both together) set what counts as done and how your study days look. See [Core concepts](#core-concepts) below.
+- **A calendar** (new in v3.2): Deckline Home shows every deadline on its day, in its own colour and icon. A calendar link *(beta)* puts your daily targets in Google, Apple or Outlook Calendar. See [Calendar](#calendar) below.
 - **Quests and Worlds** (new in v3.0, free, off by default): every day you hit a deadline's target (10 cards or more) earns a footprint, footprints bring animals to a jungle at the bottom of the deck list, and every deadline is a route of stones on the back of its deck card. Find all eight jungle animals and your footprints take you on to a second world, the Lagoon. See [Quests and Worlds](#quests-and-worlds) below.
 - Builds a **smart filtered deck** with exactly the cards you still need to hit today's target. Click the **NEW** or **REVIEW** phase button on a deck card, or the deck's name once that deck exists. If you run low before reaching today's target, an **Add** button appears next to *More* in the reviewer to top the deck back up with one click.
 - **Modernise** (new in v3.1): turns Anki's bars, the deck list and the review screen into frosted glass, over a photo you pick. See [Modernise](#modernise) below.
@@ -42,10 +44,10 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 - **Cut-off date**: splits the plan into two phases:
   - **Phase 1: NEW → Cut-off**: finish introducing new cards early.
   - **Phase 2: REVIEW → Deadline**: get young cards to stick before the deadline.
-- **Young vs. mature**: a card becomes mature once its interval reaches the **maturity threshold** (21 days by default, adjustable per deadline under *Planning → Mature after*).
+- **Young vs. mature**: a card becomes mature once its interval reaches the **maturity threshold** (21 days by default, adjustable per deadline under *Planning → Learned after*).
 - **Done today**: in the NEW phase, this is the new cards you've introduced today. In the REVIEW phase, a card only counts once it actually **matures** today (reaches that threshold). Cards you're still relearning don't inflate your progress, so the target always reflects genuine ground gained.
-- **Mature after**: one number that sets both sides of REVIEW-phase progress. Cards below it are what's still left to do, and reaching it is what counts as done. Lower it for short deadlines (see the FAQ).
-- **Counting mode** *(Planning → Daily target, beta)*: the default **Matured** mode counts REVIEW-phase progress as above. **Cards studied** counts every card you genuinely answer instead, in both phases, with the review workload added to the target on days that still have new cards. It's the better fit for a short deadline where nothing has time to mature; existing decks keep **Matured** until you change it.
+- **Learned after**: one number that sets both sides of REVIEW-phase progress. Cards below it are what's still left to do, and reaching it is what counts as done. Lower it for short deadlines (see the FAQ).
+- **Study mode** *(Planning → Your plan)*: the default **Learned cards** counts REVIEW-phase progress as above. **Every answer** counts every card you genuinely answer instead, in both phases, with the review workload added to the target on days that still have new cards. It's the better fit for a short deadline where nothing has time to mature; existing decks keep **Learned cards** until you change it. **New cards only** (beta) counts only new cards while a deck has any, and **Both together** (beta) puts new cards and reviews on every day instead of new cards first.
 
 ## Getting started
 
@@ -59,7 +61,7 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 | Location | What it shows |
 | --- | --- |
 | **Deck Browser cards** | Deck name, deadline status, phase badge (click to build a quick filtered deck), pending cards, today's progress, overall progress, and a status pill (On Track, Behind, Rest, Window closed, Complete). |
-| **Deckline Home** | A dashboard inside the stats window: today's plan, a 7-day weekly rhythm, upcoming deadlines, and decks that need attention. Open it from the stats button in the topbar. |
+| **Deckline Home** | A dashboard inside the stats window: today's plan, a calendar of your deadlines with what is coming up, and a 7-day weekly rhythm. The round button at the top right picks what it shows. Open it from the stats button in the topbar. |
 | **Topbar** | Focus mode, sort options, a "behind only" filter, and the Timeline / Pomodoro panels. |
 | **Main-screen bottom bar** | Smart messages and curated study facts (can be hidden in settings). |
 | **Deck Overview** | Today's progress as *done / target*, with phase and rest-day context. |
@@ -112,19 +114,26 @@ Deckline runs no script in the AI's page and never reads your chats. If a servic
 
 ## Stats window
 
-Open it from the stats button in the topbar:
+Open it from the stats button in the topbar. With **Modern** on, it is glass over your background, like the rest of Anki.
 
-- **Home**: daily plan and 7-day weekly rhythm.
+- **Home**: daily plan, a calendar of your deadlines and the 7-day weekly rhythm.
 - **Metrics**: deadline activity and progress patterns across all your decks.
-- **Chart**: done vs target for the last 7 days, with earned Overdrive medals and Quests footprints right on the bars. Premium adds 30 days, all time and every day ahead to your deadline.
+- **Chart**: a capsule for every day, filled with what you did against your target, for the last 7 days, with earned Overdrive medals and Quests footprints right on the bars. Premium adds 30 days, all time and every day ahead to your deadline.
 - **Heatmap**: per-deck study-day history, colored by progress against your daily targets.
 - **Milestones**: rewards for consistency, plus a Quests block with Quests and Worlds on. Purely cosmetic, never affecting scheduling.
 - **Archive**: completed deadlines with their full history, and a postcard for each one finished with Quests and Worlds on.
 
+## Calendar
+
+New in v3.2, free.
+
+- **In Deckline Home**: a month with every deadline on its day, in its own colour and icon, and a list of what is coming up. Point at a deadline to see its study days; click it to open the deck.
+- **In your own calendar** *(beta)*: under *Plugins → Calendar*, click **Get my link** and add it once to Google, Apple or Outlook Calendar. Every day shows each deck's target, and the calendar keeps itself up to date (Google can take a day to show a change). **Stop** deletes the link.
+
 ## Timeline & Pomodoro
 
-- **Timeline** shows all your deadlines, cut-off dates, and custom dates (exams, trips, milestones) in one range view.
-- **Pomodoro** is a focus/break timer on a 25/5 rhythm, with a countdown on the review screen, an end-of-session chime (testable, and can be switched off) and a button to skip a break early. Premium adds your own lengths and long breaks, a warning before the end and auto-start.
+- **Timeline** shows all your deadlines, cut-off dates, and custom dates (exams, trips, milestones) in one range view. It starts at your first start date, with a dot for today.
+- **Pomodoro** is a focus/break timer on a 25/5 rhythm, with a countdown on the review screen (**Show seconds** puts 24:59 there), an end-of-session chime (testable, and can be switched off) and a button to skip a break early. Premium adds your own lengths and long breaks, a warning before the end and auto-start.
 
 ## Settings
 
@@ -132,12 +141,12 @@ Per deck: right-click a deck → **Deadline**. Global: **Tools → Deckline sett
 
 | Page | What you configure |
 | --- | --- |
-| **Schedule** | Deck name, start date, cut-off date, deadline, and the **Daily pace** card. |
-| **Planning** | Expected total cards, daily target counting mode, daily target override, day rollover, days off, time off (vacation days). |
+| **Schedule** | Deck name, start date, cut-off date, deadline, the **Timeline** card with each phase's pace, and days off (weekdays and dates). |
+| **Planning** | **Your plan** (a preset, the study mode, the day layout and Learned after), expected total cards, daily target override, day rollover. |
 | **Progress** | Progress bar visibility, smart hints on deck cards, the review bar with its completion effect and checkpoints *(Premium)*, streaks, time-estimate multipliers. |
 | **Gamify** | Quests and Worlds, and Overdrive *(Premium)*. |
-| **Plugins** | Timeline, Pomodoro (your own rhythm *Premium*), the AI study panel, bottom bar and review messages. |
-| **Theme** | Theme gallery (2 free, 13 Premium presets you can try on), the Deadline card (accents, every icon, the bar checkpoint, a deck's own colour *(Premium)*), your own colors *(Premium)*. |
+| **Plugins** | Timeline, Pomodoro (your own rhythm *Premium*), the calendar link *(beta)*, the AI study panel, bottom bar and review messages. |
+| **Theme** | Theme gallery (2 free, 13 Premium presets you can try on), the Deadline card (accents, every icon and any emoji, the bar checkpoint, a deck's own colour *(Premium)*), your own colors *(Premium)*. |
 | **Modernise** | Classic or Modern (free with a quick review): one glass for Anki's bars, the deck list and Deckline, with Deckline beside or below your decks, and how see-through, frosted and coloured it is; flashcards as glass *(Premium)*; a photo behind Anki (8 free, your own *Premium*). |
 | **Premium** | License code entry, and Free and Premium side by side. |
 
@@ -193,13 +202,13 @@ Yes, automatically: in targets, progress, and today's counts.
 In the REVIEW phase, a card only counts toward today once it reaches the maturity threshold (21 days by default). Cards you're still relearning come back later and don't inflate your progress in the meantime, so the number always reflects real ground gained, not just answered cards.
 
 **My deadline is only two weeks away and I can never fill the review bar. Why?**
-A card only counts once it reaches the maturity threshold, and at 21 days that is physically unreachable inside a two-week window. Two ways to fix it, under the deck's *Planning → Daily target*:
-- Switch the counting mode to **Cards studied**. Every card you answer counts right away, in both phases, which is the better fit for a short cycle.
-- Or lower *Mature after* instead. Seven days is a good starting point for a cram week; more of your reviews start counting straight away.
+A card only counts once it reaches the maturity threshold, and at 21 days that is physically unreachable inside a two-week window. Two ways to fix it, under the deck's *Planning → Your plan*:
+- Switch the study mode to **Every answer** (or pick the *Weekly quiz* plan). Every card you answer counts right away, in both phases, which is the better fit for a short cycle.
+- Or lower *Learned after* instead. Seven days is a good starting point for a cram week; more of your reviews start counting straight away.
 
 **Change it at the start of a study day.** That one number sets both sides of the calculation, but the two sides do not land at the same moment: today's *done* is recomputed immediately, while the daily *target* only picks up the new value on your next study day. Deckline deliberately never rewrites a target part-way through a day, so a mid-day change looks like only half of it worked.
 
-*Mature after* and the **Cards studied** counting mode are both **beta settings**. They are new, and feedback is very welcome. One more thing worth knowing: raising *Mature after* never rewrites history, so past days keep the counts they were originally recorded with. Lowering it may raise the counts on past days, since those are recomputed from your review log.
+**New cards only** and **Both together** are **beta**. They are new in v3.2, and feedback is very welcome. One more thing worth knowing: raising *Learned after* never rewrites history, so past days keep the counts they were originally recorded with. Lowering it may raise the counts on past days, since those are recomputed from your review log.
 
 **Is progress shown daily or as a total?**
 Both: the Deck Overview, review bar and today counters are daily. The Deck Browser progress bar and deadline projections are cumulative.
