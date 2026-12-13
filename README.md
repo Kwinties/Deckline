@@ -8,7 +8,7 @@
 [![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kwinties/Deckline/issues)
 [![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5A5F?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/s/d708f4b514)
 
-![Deckline in a modern Anki](deckline_hero.gif)
+![A whole new Deckline](deckline_v4_hero.gif)
 
 </div>
 
@@ -18,6 +18,23 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 
 > **Deckline never changes how Anki schedules your cards.** It doesn't touch intervals, ease, leeches, or your algorithm (FSRS or SM-2). It only reads your collection to calculate a plan. Uninstalling Deckline leaves your cards exactly as they are.
 
+## New in v4.0: a whole new Deckline
+
+![Your day in one card](deckline_v4_today.png)
+
+- **Your day in one card**: the Today card says which deck to start with and how long the day takes. **Start** opens today's cards.
+- **A new deadline card**: the deck on the left, today on the right, ten segments toward your target and on to your medals.
+- **Your screen, your way**: the **Layout** button shows your screen as a small map. Drag widgets where you want them.
+- **Every deck its own page**: today as a dial, Anki's queue, your cards and the plan.
+- **Catch up after a short day**: the next three study days take a few extra cards.
+- **Glass all the way**: under Modern the card flows under the glass bars, and popups are glass too.
+
+![Every deadline, at a glance](deckline_v4_card.png)
+
+![Your screen, your way](deckline_v4_layout.png)
+
+![Every deck, its own page](deckline_v4_deckpage.png)
+
 ## What Deckline does
 
 - Creates a **deadline-based study plan** per deck, split into a **NEW** phase and a **REVIEW** phase.
@@ -26,10 +43,12 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 - Includes subdecks automatically in targets, progress and today's counts.
 - Supports start dates, custom display names, expected total cards, and manual daily target overrides.
 - Shows a **live daily pace** while you pick your dates: new cards a day until the cut-off, then reviews a day until the deadline, updating as you type. The same card runs backwards too, turning a pace you choose into the dates that deliver it.
-- **Your plan** (new in v3.2): four presets on the *Planning* page (Exam in months, Weekly quiz, Just the new cards, Both together) set what counts as done and how your study days look. See [Core concepts](#core-concepts) below.
+- **Your day in one card** (new in v4.0): a Today card above your deadlines says which deck to start with and how long the day takes. **Start** opens today's cards, a tile per deck shows what is left, and when Deckline notices something (a short day, a cutoff passed with new cards left, a day far ahead) it says so there with one button. The deck cards, a deck's page, Pomodoro and Stats all count today the same way.
+- **Your screen, your way** (new in v4.0): the **Layout** button shows your screen as a small map. Drag the Today card, the widgets, Coming up, the jungle and the bottom bar between the row above your decks and the column, or switch off what you do not need.
+- **Your plan** (new in v3.2): six presets on the *Plan* page (Exam in months, Exam in weeks, Weekly quiz, Learn then drill, Just the new cards, Both together) set what counts as done and how your study days look. See [Core concepts](#core-concepts) below.
 - **A calendar** (new in v3.2): Deckline Home shows every deadline on its day, in its own colour and icon. A calendar link *(beta)* puts your daily targets in Google, Apple or Outlook Calendar. See [Calendar](#calendar) below.
 - **Quests and Worlds** (new in v3.0, free, off by default): every day you hit a deadline's target (10 cards or more) earns a footprint, footprints bring animals to a jungle at the bottom of the deck list, and every deadline is a route of stones on the back of its deck card. Find all eight jungle animals and your footprints take you on to a second world, the Lagoon. See [Quests and Worlds](#quests-and-worlds) below.
-- Builds a **smart filtered deck** with exactly the cards you still need to hit today's target. Click the **NEW** or **REVIEW** phase button on a deck card, or the deck's name once that deck exists. If you run low before reaching today's target, an **Add** button appears next to *More* in the reviewer to top the deck back up with one click.
+- Builds a **smart filtered deck** with exactly the cards you still need to hit today's target. Click a deck's name on its card, or **Start** on the Today card. If you run low before reaching today's target, an **Add** button appears next to *More* in the reviewer to top the deck back up with one click.
 - **Modernise** (new in v3.1): turns Anki's bars, the deck list and the review screen into frosted glass, over a photo you pick. See [Modernise](#modernise) below.
 - **AI study panel** (new in v3.1, free, off by default): Claude, ChatGPT, Gemini or Perplexity in a panel beside your card. See [AI study panel](#ai-study-panel) below.
 
@@ -44,33 +63,34 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 - **Cut-off date**: splits the plan into two phases:
   - **Phase 1: NEW → Cut-off**: finish introducing new cards early.
   - **Phase 2: REVIEW → Deadline**: get young cards to stick before the deadline.
-- **Young vs. mature**: a card becomes mature once its interval reaches the **maturity threshold** (21 days by default, adjustable per deadline under *Planning → Learned after*).
+- **Young vs. mature**: a card becomes mature once its interval reaches the **maturity threshold** (21 days by default, adjustable per deadline under *Plan → Your plan → Customize*).
 - **Done today**: in the NEW phase, this is the new cards you've introduced today. In the REVIEW phase, a card only counts once it actually **matures** today (reaches that threshold). Cards you're still relearning don't inflate your progress, so the target always reflects genuine ground gained.
 - **Learned after**: one number that sets both sides of REVIEW-phase progress. Cards below it are what's still left to do, and reaching it is what counts as done. Lower it for short deadlines (see the FAQ).
-- **Study mode** *(Planning → Your plan)*: the default **Learned cards** counts REVIEW-phase progress as above. **Every answer** counts every card you genuinely answer instead, in both phases, with the review workload added to the target on days that still have new cards. It's the better fit for a short deadline where nothing has time to mature; existing decks keep **Learned cards** until you change it. **New cards only** (beta) counts only new cards while a deck has any, and **Both together** (beta) puts new cards and reviews on every day instead of new cards first.
+- **Study mode** *(Plan → Your plan)*: the default **Learned cards** counts REVIEW-phase progress as above. **Every answer** counts every card you genuinely answer instead, in both phases, with the review workload added to the target on days that still have new cards. It's the better fit for a short deadline where nothing has time to mature; existing decks keep **Learned cards** until you change it. **New cards only** (beta) counts only new cards while a deck has any, and **Both together** (beta) puts new cards and reviews on every day instead of new cards first.
 
 ## Getting started
 
 1. Install Deckline from AnkiWeb (badge above) and restart Anki.
-2. On the deck list, right-click a deck and choose **Deadline**, or click **Set a deadline** at the bottom of the Deckline column (open **Tools → Deckline settings** for the global view).
+2. On the deck list, right-click a deck and choose **Deadline**, or click **Set a deadline** at the bottom of the Deckline column (click **Deckline** in the menu bar, right of Help, for the global view).
 3. Set a deadline date and, if the deck has subdecks, whether they should count toward it.
-4. Deckline now shows today's target on the deck list. Click the **NEW** or **REVIEW** badge on a deck card to instantly build a filtered "Today's Target" deck sized to exactly what you still need, and start studying.
+4. Deckline now shows today's target on the deck list. Click the deck's name on its card (or **Start** on the Today card) to build a filtered "Today's Target" deck sized to exactly what you still need, and start studying.
 
 ## Where you see Deckline
 
 | Location | What it shows |
 | --- | --- |
-| **Deck Browser cards** | Deck name, deadline status, phase badge (click to build a quick filtered deck), pending cards, today's progress, overall progress, and a status pill (On Track, Behind, Rest, Window closed, Complete). |
-| **Deckline Home** | A dashboard inside the stats window: today's plan, a calendar of your deadlines with what is coming up, and a 7-day weekly rhythm. The round button at the top right picks what it shows. Open it from the stats button in the topbar. |
-| **Topbar** | Focus mode, sort options, a "behind only" filter, and the Timeline / Pomodoro panels. |
-| **Main-screen bottom bar** | Smart messages and curated study facts (can be hidden in settings). |
-| **Deck Overview** | Today's progress as *done / target*, with phase and rest-day context. |
+| **Today card** | Which deck to start with, how long the day takes, a tile per deck with what is left, and a **Start** button. A note when Deckline notices something, and a DONE stamp once every target is hit. |
+| **Deck Browser cards** | The deck on the left (its icon inside an edge that fills with the plan, the phase and the plan's progress, the name, which opens today's cards, and a countdown to the deadline), today on the right (a status, *done / target* and ten segments that fill toward the target, then toward your medals in Overdrive). Deadlines that have not started share one **Coming up** panel. |
+| **Deckline Home** | A dashboard inside the stats window: today's plan, a calendar of your deadlines with what is coming up, and a 7-day weekly rhythm. Open it with **Stats** above your deadlines; **On startup** opens it with Anki. |
+| **Strip above the deadlines** | A count per status, the Pomodoro, **Stats** and **Layout** (what the screen shows and where, plus Show and Sort). |
+| **Main-screen bottom bar** | A slim ticker of curated study facts (can be switched off under Layout). |
+| **Deck Overview** | A deadline's page as tiles: today as a dial with what is left and how long it takes, Anki's queue, your cards (learned, young, new) and the plan from start to deadline, with Study Now under them. |
 | **Review screen** | A progress bar that updates live while you review, with a completion effect and the Add button on your quick filtered decks, plus Overdrive and checkpoints *(Premium)*. |
 | **Anki's own screens** | With **Modern** on: glass bars, a glass deck list and your photo behind it all. With the AI study panel on: an AI button in the top bar. |
 
 ## Quests and Worlds
 
-![Quests and Worlds](deckline_quests.png)
+![Quests and Worlds](deckline_v4_quests.png)
 
 New in v3.0. A small game on top of your deadlines, free and off by default. Turn it on under *Gamify → Quests and Worlds* in the settings. It never changes your targets or your cards.
 
@@ -82,7 +102,7 @@ New in v3.0. A small game on top of your deadlines, free and off by default. Tur
 - **The Lagoon**: find all eight jungle animals and your next footprint takes you to the sea, a lagoon half above and half below the water, with eight new animals, a shop of its own and a beach path for your routes. A message in a bottle in the jungle river tells you it is coming.
 - **Postcards and stats**: every deadline you archive sends a postcard of your world that day, kept in an album in the Quests window. The chart and the heatmap show a paw on every day that earned a footprint.
 
-The **Quests** window (from the world card or the *Quests* tab in the topbar) has the animals, the shop, your routes, the postcards and a **Guide** with pictures.
+The **Quests** window (from the world card) has the animals, the shop, your routes, the postcards and a **Guide** with pictures.
 
 **Premium adds** coins for your best Overdrive medal each day, a golden chest beside every wooden one, four more explorers, and the items and the ninth animal that finish both worlds (a waterfall, a red flower, lanterns and fireflies in the jungle; glass floats, glowing plankton, a sea anemone and a shipwreck in the lagoon). Everything else in Quests and Worlds is free.
 
@@ -102,7 +122,7 @@ Deckline leaves Anki's screens alone when Onigiri is installed, because Onigiri 
 
 ## AI study panel
 
-![Ask AI about a card](deckline_ai.png)
+![Study in glass, with AI beside it](deckline_v4_study.png)
 
 New in v3.1, free. Switch it on under *Plugins → AI study panel* and an AI button appears in Anki's top bar.
 
@@ -114,13 +134,14 @@ Deckline runs no script in the AI's page and never reads your chats. If a servic
 
 ## Stats window
 
+![Stats](deckline_v4_stats.png)
+
 Open it from the stats button in the topbar. With **Modern** on, it is glass over your background, like the rest of Anki.
 
-- **Home**: daily plan, a calendar of your deadlines and the 7-day weekly rhythm.
-- **Metrics**: deadline activity and progress patterns across all your decks.
-- **Chart**: a capsule for every day, filled with what you did against your target, for the last 7 days, with earned Overdrive medals and Quests footprints right on the bars. Premium adds 30 days, all time and every day ahead to your deadline.
+- **Overview**: a calendar of your deadlines and the 7-day weekly rhythm.
+- **Chart**: a capsule for every day, filled with what you did against your target, for the last 7 or 30 days, with earned Overdrive medals and Quests footprints right on the bars. Premium adds all time and every day ahead to your deadline.
 - **Heatmap**: per-deck study-day history, colored by progress against your daily targets.
-- **Milestones**: rewards for consistency, plus a Quests block with Quests and Worlds on. Purely cosmetic, never affecting scheduling.
+- **Milestones**: rewards for consistency and your personal bests, plus a Quests block with Quests and Worlds on. Purely cosmetic, never affecting scheduling.
 - **Archive**: completed deadlines with their full history, and a postcard for each one finished with Quests and Worlds on.
 
 ## Calendar
@@ -133,21 +154,19 @@ New in v3.2, free.
 ## Timeline & Pomodoro
 
 - **Timeline** shows all your deadlines, cut-off dates, and custom dates (exams, trips, milestones) in one range view. It starts at your first start date, with a dot for today.
-- **Pomodoro** is a focus/break timer on a 25/5 rhythm, with a countdown on the review screen (**Show seconds** puts 24:59 there), an end-of-session chime (testable, and can be switched off) and a button to skip a break early. Premium adds your own lengths and long breaks, a warning before the end and auto-start.
+- **Pomodoro** is a focus/break timer in your own rhythm (25/5 to start), with a countdown on the review screen (**Show seconds** puts 24:59 there), an end-of-session chime (testable, and can be switched off), a button to skip a break early, long breaks, a warning before the end and auto-start.
 
 ## Settings
 
-Per deck: right-click a deck → **Deadline**. Global: **Tools → Deckline settings**.
+Per deck: right-click a deck → **Deadline**. Global: **Deckline** in Anki's menu bar, right of Help.
 
 | Page | What you configure |
 | --- | --- |
-| **Schedule** | Deck name, start date, cut-off date, deadline, the **Timeline** card with each phase's pace, and days off (weekdays and dates). |
-| **Planning** | **Your plan** (a preset, the study mode, the day layout and Learned after), expected total cards, daily target override, day rollover. |
-| **Progress** | Progress bar visibility, smart hints on deck cards, the review bar with its completion effect and checkpoints *(Premium)*, streaks, time-estimate multipliers. |
+| **Plan** | **Deck and dates** (name, start, deadline, days off; Customize: new day start, auto-postpone, the deadline day, time per card), **Your plan** (a preset; Customize: study mode, day layout, Learned after, cutoff, expected deck size) and the **Timeline** with each phase's pace (drag the dot to try another cutoff). A new deadline opens just this page. |
+| **Plugins** | The review bar with its completion effect, Pomodoro, the calendar link *(beta)* and the AI study panel. |
 | **Gamify** | Quests and Worlds, and Overdrive *(Premium)*. |
-| **Plugins** | Timeline, Pomodoro (your own rhythm *Premium*), the calendar link *(beta)*, the AI study panel, bottom bar and review messages. |
-| **Theme** | Theme gallery (2 free, 13 Premium presets you can try on), the Deadline card (accents, every icon and any emoji, the bar checkpoint, a deck's own colour *(Premium)*), your own colors *(Premium)*. |
-| **Modernise** | Classic or Modern (free with a quick review): one glass for Anki's bars, the deck list and Deckline, with Deckline beside or below your decks, and how see-through, frosted and coloured it is; flashcards as glass *(Premium)*; a photo behind Anki (8 free, your own *Premium*). |
+| **Modernise** | Classic or Modern (free with a quick review): one glass for Anki's bars, the deck list and Deckline, with Deckline beside or below your decks, and how see-through, frosted and coloured it is; flashcards as glass *(Premium)*; a photo behind Anki (8 free; your own, or a folder with a new one each day, *Premium*). |
+| **Theme** | Theme gallery (2 free, 13 Premium presets you can try on), the Deadline card (accents, every icon and any emoji, smart hints, the bar checkpoint, a deck's own colour *(Premium)*), your own colors *(Premium)*. |
 | **Premium** | License code entry, and Free and Premium side by side. |
 
 ## Free vs. Premium
@@ -157,12 +176,14 @@ Free covers everything to plan, study and stay on track. Premium is **€5 once*
 | | Free | Premium adds |
 | --- | --- | --- |
 | **More** | Up to 3 deadlines at once (custom Timeline dates count) | Unlimited deadlines |
-| **Deeper** | The chart for the last 7 days; Pomodoro on a 25/5 rhythm; Quests and Worlds, both worlds; streaks; the completion effect | The full chart, with the road to your deadline; Overdrive: medals past your target; Medal coins and golden chests; Pomodoro in your own rhythm |
-| **Your style** | The Deckline and Deckline Light themes; eight background photos; every deck icon, and accents per deadline | 13 more themes; Your own colors, for each deck too; Your own background photo; Flashcards as frosted glass; Four explorers, every world finished |
+| **Deeper** | The chart for the last 30 days; Pomodoro in your own rhythm; Quests and Worlds, both worlds; streaks; the completion effect | The full chart, with the road to your deadline; Overdrive: medals past your target; Medal coins and golden chests |
+| **Your style** | The Deckline and Deckline Light themes; eight background photos; every deck icon, and accents per deadline | 13 more themes; Your own colors, for each deck too; Your own background photo; A folder of photos, a new one each day; Flashcards as frosted glass; Four explorers, every world finished |
 
 **Free with a review: Modern.** Leave a quick review on AnkiWeb and Modern is yours: glass across Anki, with its opacity, blur and color. Click the Modern picture on the Modernise page.
 
 Everything you had stays: a lapsed licence keeps your Premium settings stored for when it comes back, and nothing that is free will ever become Premium.
+
+**A work in progress.** Deckline keeps changing, and Premium is how you support that. Premium features can change at any time. You usually get new features first, and some may become free later. No promises either way.
 
 ## How targets are calculated
 
@@ -174,7 +195,7 @@ Everything you had stays: a lapsed licence keeps your Premium settings stored fo
 
 ## Planning from a pace instead of a date
 
-The **Daily pace** card on the Schedule page runs that calculation in both
+The **Timeline** card on the Plan page runs that calculation in both
 directions.
 
 **Current forecast** reads your dates back as cards per day, live while you type
@@ -183,7 +204,8 @@ cut-off, then reviews a day until the deadline.
 
 **Custom pace** runs the same sum backwards. Set the number you want for each
 phase and Deckline returns the cut-off and the deadline that deliver both, ready
-to apply to your date fields in one click.
+to apply to your date fields in one click. Or drag the cut-off dot along the
+timeline and watch both numbers move.
 
 There is a field per phase rather than one, because the cut-off is what sets how
 long the REVIEW phase is. Moving only the deadline drags the cut-off along with
@@ -202,7 +224,7 @@ Yes, automatically: in targets, progress, and today's counts.
 In the REVIEW phase, a card only counts toward today once it reaches the maturity threshold (21 days by default). Cards you're still relearning come back later and don't inflate your progress in the meantime, so the number always reflects real ground gained, not just answered cards.
 
 **My deadline is only two weeks away and I can never fill the review bar. Why?**
-A card only counts once it reaches the maturity threshold, and at 21 days that is physically unreachable inside a two-week window. Two ways to fix it, under the deck's *Planning → Your plan*:
+A card only counts once it reaches the maturity threshold, and at 21 days that is physically unreachable inside a two-week window. Two ways to fix it, under the deck's *Plan → Your plan*:
 - Switch the study mode to **Every answer** (or pick the *Weekly quiz* plan). Every card you answer counts right away, in both phases, which is the better fit for a short cycle.
 - Or lower *Learned after* instead. Seven days is a good starting point for a cram week; more of your reviews start counting straight away.
 
@@ -232,7 +254,7 @@ Both: the Deck Overview, review bar and today counters are daily. The Deck Brows
 - Set the cut-off a few days before the final deadline to leave breathing room.
 - Use "expected total cards" for decks that are still growing.
 - Use Timeline for cross-deck planning around exam dates.
-- Check Deckline Home before you start reviewing to see the day's plan at a glance.
+- The Today card on the deck list is the day's plan at a glance; **Start** opens the deck to do first.
 - Use the review bar as your done-for-today indicator while studying.
 
 ---
@@ -240,3 +262,5 @@ Both: the Deck Overview, review bar and today counters are daily. The Deck Brows
 Found a bug or have an idea? [Open an issue on GitHub](https://github.com/Kwinties/Deckline/issues).
 
 If Deckline helps you stay on track, consider [supporting development on Ko-fi](https://ko-fi.com/s/d708f4b514).
+
+Numbers and labels are set in [Departure Mono](https://departuremono.com/) by Helena Zhang, under the SIL Open Font License 1.1 (the licence ships with the add-on).
