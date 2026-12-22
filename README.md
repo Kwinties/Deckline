@@ -18,7 +18,18 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 
 > **Deckline never changes how Anki schedules your cards.** It doesn't touch intervals, ease, leeches, or your algorithm (FSRS or SM-2). It only reads your collection to calculate a plan. Uninstalling Deckline leaves your cards exactly as they are.
 
-## New in v4.0: a whole new Deckline
+## New in v4.1: Daily Dive, and Deckline in your language
+
+![Every deck is a dive](deckline_v4_dive.png)
+
+- **Daily Dive**: every deck is a dive. Know a hard card and you sink deeper, past real animals and facts about the sea. Free, in beta, and off until you turn it on. See [Daily Dive](#daily-dive).
+- **Deckline in your language**: German, Spanish, French, Japanese, Dutch, Brazilian Portuguese and Simplified Chinese. It follows Anki's language, or pick one under *Settings → Theme*.
+- **Pixel or classic letters**: not a fan of the pixel font? Choose **Classic** under *Settings → Theme*.
+- **Faster**: the deck list no longer slows down with a long review history.
+
+![Deckline in your language](deckline_v4_languages.png)
+
+## A whole new Deckline (v4.0)
 
 ![Your day in one card](deckline_v4_today.png)
 
@@ -43,11 +54,12 @@ Deckline helps you finish Anki decks before a chosen **deadline** by turning the
 - Includes subdecks automatically in targets, progress and today's counts.
 - Supports start dates, custom display names, expected total cards, and manual daily target overrides.
 - Shows a **live daily pace** while you pick your dates: new cards a day until the cut-off, then reviews a day until the deadline, updating as you type. The same card runs backwards too, turning a pace you choose into the dates that deliver it.
-- **Your day in one card** (new in v4.0): a Today card above your deadlines says which deck to start with and how long the day takes. **Start** opens today's cards, a tile per deck shows what is left, and when Deckline notices something (a short day, a cutoff passed with new cards left, a day far ahead) it says so there with one button. The deck cards, a deck's page, Pomodoro and Stats all count today the same way.
-- **Your screen, your way** (new in v4.0): the **Layout** button shows your screen as a small map. Drag the Today card, the widgets, Coming up, the jungle and the bottom bar between the row above your decks and the column, or switch off what you do not need.
+- **Your day in one card**: a Today card above your deadlines says which deck to start with and how long the day takes. **Start** opens today's cards, a tile per deck shows what is left, and when Deckline notices something (a short day, a cutoff passed with new cards left, a day far ahead) it says so there with one button. The deck cards, a deck's page, Pomodoro and Stats all count today the same way.
+- **Your screen, your way**: the **Layout** button shows your screen as a small map. Drag the Today card, the widgets, Coming up, the jungle and the bottom bar between the row above your decks and the column, or switch off what you do not need.
 - **Your plan** (new in v3.2): six presets on the *Plan* page (Exam in months, Exam in weeks, Weekly quiz, Learn then drill, Just the new cards, Both together) set what counts as done and how your study days look. See [Core concepts](#core-concepts) below.
 - **A calendar** (new in v3.2): Deckline Home shows every deadline on its day, in its own colour and icon. A calendar link *(beta)* puts your daily targets in Google, Apple or Outlook Calendar. See [Calendar](#calendar) below.
 - **Quests and Worlds** (new in v3.0, free, off by default): every day you hit a deadline's target (10 cards or more) earns a footprint, footprints bring animals to a jungle at the bottom of the deck list, and every deadline is a route of stones on the back of its deck card. Find all eight jungle animals and your footprints take you on to a second world, the Lagoon. See [Quests and Worlds](#quests-and-worlds) below.
+- **Daily Dive** (free, off by default): every deck you study is a dive in a little bathysphere, and its target is the sea floor. Know a hard card and you fall further, with an animal to show for it. *Inspired by [Krillion](https://krillion.io).* See [Daily Dive](#daily-dive) below.
 - Builds a **smart filtered deck** with exactly the cards you still need to hit today's target. Click a deck's name on its card, or **Start** on the Today card. If you run low before reaching today's target, an **Add** button appears next to *More* in the reviewer to top the deck back up with one click.
 - **Modernise** (new in v3.1): turns Anki's bars, the deck list and the review screen into frosted glass, over a photo you pick. See [Modernise](#modernise) below.
 - **AI study panel** (new in v3.1, free, off by default): Claude, ChatGPT, Gemini or Perplexity in a panel beside your card. See [AI study panel](#ai-study-panel) below.
@@ -105,6 +117,22 @@ New in v3.0. A small game on top of your deadlines, free and off by default. Tur
 The **Quests** window (from the world card) has the animals, the shop, your routes, the postcards and a **Guide** with pictures.
 
 **Premium adds** coins for your best Overdrive medal each day, a golden chest beside every wooden one, four more explorers, and the items and the ninth animal that finish both worlds (a waterfall, a red flower, lanterns and fireflies in the jungle; glass floats, glowing plankton, a sea anemone and a shipwreck in the lagoon). Everything else in Quests and Worlds is free.
+
+## Daily Dive
+
+*Inspired by [Krillion](https://krillion.io).*
+
+In beta. A dive through the day, free and off by default. Turn it on under *Gamify → Daily Dive* in the settings. Like Quests and Worlds it never changes your targets or your cards.
+
+- **Every deck is a dive**: a card you know takes you down, and the deck's target is the sea floor, 5,500 m down. Depth is your score, so you can miss the floor. A miss gives nothing, a second try counts half, and nothing takes you back up. Your deepest dive is the day's. The review bar shows how many cards are done and whether you are on pace for the floor.
+- **Finds**: know one of your hardest cards and you fall further, with an animal to show for it: a Rare, a Deep cut or, very seldom, a Once in an ocean. New cards have a small chance too. 24 animals in four zones, from the flying fish to the dumbo octopus.
+- **Gear**: before each dive you can take one of three: a heavy anchor, a spare tank or a rescue line. Just start and you dive without.
+- **Air**: a card that takes you much longer than usual sinks a little less. It goes by your own pace, and you can switch it off.
+- **The sea behind your cards**: in the reviewer the water darkens as you sink, past the mark of your last dive in this deck. Your cards sit in a pixel panel. You can keep your note type's own font, and switch the facts or the sounds off.
+- **Your collection**: the **Daily Dive** tab in the Quests window shows every animal you found and your dives of the last 30 days. Today's dive is also a page of the world card and a DEPTH widget for the row above your decks.
+- **Nothing holds you up**: the next card is always there, and the sea stays still with reduced motion.
+
+The first stretch of the trench, to 7,150 m, is free. **Premium adds** the rest: with Overdrive on you can sink to Challenger Deep, with four more animals to find. The review screen never mentions it. Animals you found there stay yours if Premium lapses.
 
 ## Modernise
 
@@ -164,9 +192,9 @@ Per deck: right-click a deck → **Deadline**. Global: **Deckline** in Anki's me
 | --- | --- |
 | **Plan** | **Deck and dates** (name, start, deadline, days off; Customize: new day start, auto-postpone, the deadline day, time per card), **Your plan** (a preset; Customize: study mode, day layout, Learned after, cutoff, expected deck size) and the **Timeline** with each phase's pace (drag the dot to try another cutoff). A new deadline opens just this page. |
 | **Plugins** | The review bar with its completion effect, Pomodoro, the calendar link *(beta)* and the AI study panel. |
-| **Gamify** | Quests and Worlds, and Overdrive *(Premium)*. |
+| **Gamify** | Quests and Worlds, Daily Dive (the sea and the facts), and Overdrive *(Premium)*. |
 | **Modernise** | Classic or Modern (free with a quick review): one glass for Anki's bars, the deck list and Deckline, with Deckline beside or below your decks, and how see-through, frosted and coloured it is; flashcards as glass *(Premium)*; a photo behind Anki (8 free; your own, or a folder with a new one each day, *Premium*). |
-| **Theme** | Theme gallery (2 free, 13 Premium presets you can try on), the Deadline card (accents, every icon and any emoji, smart hints, the bar checkpoint, a deck's own colour *(Premium)*), your own colors *(Premium)*. |
+| **Theme** | The language and the font (pixel or classic), the theme gallery (2 free, 13 Premium presets you can try on), the Deadline card (accents, every icon and any emoji, smart hints, the bar checkpoint, a deck's own colour *(Premium)*), your own colors *(Premium)*. |
 | **Premium** | License code entry, and Free and Premium side by side. |
 
 ## Free vs. Premium
@@ -176,7 +204,7 @@ Free covers everything to plan, study and stay on track. Premium is **€5 once*
 | | Free | Premium adds |
 | --- | --- | --- |
 | **More** | Up to 3 deadlines at once (custom Timeline dates count) | Unlimited deadlines |
-| **Deeper** | The chart for the last 30 days; Pomodoro in your own rhythm; Quests and Worlds, both worlds; streaks; the completion effect | The full chart, with the road to your deadline; Overdrive: medals past your target; Medal coins and golden chests |
+| **Deeper** | The chart for the last 30 days; Pomodoro in your own rhythm; Quests and Worlds, both worlds; Daily Dive, to 7,150 m; streaks; the completion effect | The full chart, with the road to your deadline; Overdrive: medals past your target; Medal coins and golden chests; Daily Dive all the way down the trench |
 | **Your style** | The Deckline and Deckline Light themes; eight background photos; every deck icon, and accents per deadline | 13 more themes; Your own colors, for each deck too; Your own background photo; A folder of photos, a new one each day; Flashcards as frosted glass; Four explorers, every world finished |
 
 **Free with a review: Modern.** Leave a quick review on AnkiWeb and Modern is yours: glass across Anki, with its opacity, blur and color. Click the Modern picture on the Modernise page.
