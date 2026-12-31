@@ -8,6 +8,8 @@
 [![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kwinties/Deckline/issues)
 [![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5A5F?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/s/d708f4b514)
 
+▶️ **[Watch it in 80 seconds](https://www.youtube.com/watch?v=YfICFcuPwvo)**
+
 ![A whole new Deckline](deckline_v4_hero.gif)
 
 </div>
